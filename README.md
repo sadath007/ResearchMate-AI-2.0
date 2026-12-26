@@ -1,5 +1,7 @@
 :::writing{variant="document" id="62841"}
 
+🚀 \*\*Live Demo:\*\* https://researchmate-ai-20-5qn96vgleuzqoojdkgn67s.streamlit.app/
+
 \# ResearchMate AI 2.0
 
 
